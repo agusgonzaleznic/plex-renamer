@@ -29,7 +29,7 @@ jobs:
   # breaking change.
   tests:
     name: Tests
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-tests.yml@0938feb26149788717c639af3d1cf1f3a96ca2c8 # v1.12.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-tests.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
     with:
       runs-on: macos-15
       python-versions: '["3.12", "3.13", "3.14", "3.15"]'
@@ -41,7 +41,7 @@ jobs:
     name: Package build
     # The build release.yml runs, on every change, so a stale requirements/build.txt or a broken
     # build fails a pull request instead of a release (a v* tag can never move).
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-build.yml@0938feb26149788717c639af3d1cf1f3a96ca2c8 # v1.12.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-build.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
     with:
       build-constraints: requirements/build.txt
 
@@ -52,7 +52,7 @@ jobs:
     name: Release
     if: github.event_name == 'pull_request'
     needs: package
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/version-tag.yml@973ef56b7c5ef15c5cdb694ae8d57ba7929539bd # v1.11.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/version-tag.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
     permissions:
       contents: read
     with:
@@ -69,7 +69,7 @@ jobs:
     name: Release
     if: github.event_name == 'push'
     needs: [tests, package]
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/version-tag.yml@973ef56b7c5ef15c5cdb694ae8d57ba7929539bd # v1.11.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/version-tag.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
     permissions:
       contents: write
       actions: write
