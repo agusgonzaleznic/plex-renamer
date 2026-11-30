@@ -30,7 +30,7 @@ concurrency:
 jobs:
   tests:
     name: Tests
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-tests.yml@0938feb26149788717c639af3d1cf1f3a96ca2c8 # v1.12.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-tests.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
     permissions:
       contents: read
     with:
@@ -42,7 +42,7 @@ jobs:
   # Fails when the tag differs from the version in plexrenamer/__init__.py.
   build:
     name: Package build
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-build.yml@0938feb26149788717c639af3d1cf1f3a96ca2c8 # v1.12.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-build.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
     permissions:
       contents: read
     with:
@@ -52,7 +52,7 @@ jobs:
   release:
     name: Release
     needs: [tests, build]
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/github-release.yml@0938feb26149788717c639af3d1cf1f3a96ca2c8 # v1.12.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/github-release.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
     permissions:
       contents: write
     with:
