@@ -39,7 +39,7 @@ SQLite journal, which makes every run reversible.
 
 Here is a small made-up library before a run:
 
-```
+```text
 Movies/
   Paper.Lanterns.2015.720p.WEB-DL.mp4
   The.Quiet.Harbour.2019.1080p.BluRay.x264-GRP/
@@ -58,7 +58,7 @@ Series/
 And the same library after `plex-renamer apply`, with one correction that gives the show its year
 and an IMDb id (see [decisions files](#-correcting-the-tool-with-decisions-files)):
 
-```
+```text
 Movies/
   Paper Lanterns (2015)/
     Paper Lanterns (2015).mp4
@@ -157,7 +157,7 @@ plex-renamer --root /Volumes/Media --categories Movies Series plan
 This reads the library and changes nothing in it. On the made-up library above it printed (report
 paths left out):
 
-```
+```text
 units: 3   file moves: 7
   Movies                 4 moves
   Series                 3 moves
@@ -206,7 +206,7 @@ It renames with a progress bar, deletes the ads and `.DS_Store` files once every
 through, checks the result, and ends with the command that reverses the run. Shortened, without the
 progress bars:
 
-```
+```text
 run id        : 1
 done: 14 operations succeeded, 0 failed
 deleting: 1 .DS_Store file, 1 torrent-site ad

@@ -20,4 +20,4 @@ jobs:
   # action pins"): renaming it is a breaking change.
   lint:
     name: Lint
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/actions-lint.yml@bdbc2d808e6b020d8088a84722234b5e44d2cc7e # v1.13.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/actions-lint.yml@955e71439324eece3f638134149ab208cb4a9b5d # v1.15.0
