@@ -1,0 +1,22 @@
+# Lints this repository's Markdown with the shared rules in github-reusable-workflows
+# (markdown-lint.yml), on every pull request and push to main. The pin also pins the rules:
+# a bump of it can change what is flagged.
+
+name: Lint Markdown
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  markdown:
+    name: Markdown
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/markdown-lint.yml@955e71439324eece3f638134149ab208cb4a9b5d # v1.15.0
