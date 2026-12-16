@@ -19,4 +19,4 @@ concurrency:
 jobs:
   markdown:
     name: Markdown
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/markdown-lint.yml@955e71439324eece3f638134149ab208cb4a9b5d # v1.15.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/markdown-lint.yml@b6e258f6c8a74a44b0b8fb8a1d4fe5fdce17bd14 # v1.16.0
