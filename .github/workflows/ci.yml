@@ -41,7 +41,7 @@ jobs:
     name: Package build
     # The build release.yml runs, on every change, so a stale requirements/build.txt or a broken
     # build fails a pull request instead of a release (a v* tag can never move).
-    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-build.yml@955e71439324eece3f638134149ab208cb4a9b5d # v1.15.0
+    uses: agusgonzaleznic/github-reusable-workflows/.github/workflows/python-build.yml@b6e258f6c8a74a44b0b8fb8a1d4fe5fdce17bd14 # v1.16.0
     with:
       build-constraints: requirements/build.txt
 
