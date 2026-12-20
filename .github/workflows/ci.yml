@@ -35,6 +35,9 @@ jobs:
       python-versions: '["3.12", "3.13", "3.14", "3.15"]'
       # The tool needs only the standard library.
       install-requirements: false
+      # The limit also covers the wait for a macOS runner, which can pass 15 minutes when many
+      # macOS jobs start at once: such jobs were cancelled before running a single step.
+      timeout-minutes: 45
       test-command: .venv/bin/python -m unittest discover -s tests
 
   package:
